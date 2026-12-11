@@ -64,7 +64,8 @@ window.HERO_SHORT = {
   30: "WD",              // Witch Doctor
   11: "SF",              // Shadow Fiend
   79: "SD",              // Shadow Demon
-  88: "Nyx"              // Nyx Assassin
+  88: "Nyx",             // Nyx Assassin
+  150: "BnB"             // Bex (im Spiel "Bex & Bogg")
 };
 
 // Der Admin-Bereich steckt in nur-lokal/admin.js. Dieser Ordner wird nicht hochgeladen,
