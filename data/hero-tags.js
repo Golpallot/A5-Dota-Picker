@@ -131,6 +131,7 @@ window.DOTA_TAGS = {
   137: ["3", "initiation stun tanky teamfight", "Pulverize als Setup."],
   138: ["12", "physical magic scaling", "Pierce the Veil gegen physische Counter."],
   145: ["12", "physical tempo", "Mobiler Rechtsklick-Held."],
+  150: ["45", "stun setup initiation push tanky magic", "Neu in 7.42 – Einschätzung noch grob, bitte korrigieren."],
   155: ["5", "heal save teamfight", "Buffs per Lied für das Team."]
 };
 

@@ -560,10 +560,16 @@
   }
 
   function proInfo() {
-    const p = OD.state.pro;
-    if (!p) return "";
-    const quelle = OD.state.proSource === "live" && OD.state.source === "live" ? "" : ` · Snapshot vom ${p.date}`;
-    return `Meta: Divine+ & Profi-Turniere (${p.games[1] || 0} T1, ${p.games[2] || 0} T2 der letzten ${p.days} Tage)${quelle}`;
+    const p = OD.state.pro, pub = OD.state.pub, patch = window.PATCH || {};
+    const teile = [`Meta: nur Patch ${patch.name || "?"}`];
+    if (pub && pub.spiele) {
+      const n = pub.spiele >= 1e6 ? (pub.spiele / 1e6).toFixed(1).replace(".", ",") + " Mio." : Math.round(pub.spiele / 1000) + "k";
+      teile.push(`Divine+ (${n} Partien)`);
+    }
+    if (p) teile.push(`Profi ${p.games[1] || 0} T1 / ${p.games[2] || 0} T2`);
+    const live = OD.state.source === "live" && OD.state.proSource === "live";
+    if (!live) teile.push(`Snapshot vom ${(p && p.date) || (pub && pub.date) || "?"}`);
+    return teile.join(" · ");
   }
 
   function teamSummary() {

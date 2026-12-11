@@ -145,5 +145,6 @@ window.HERO_CAPS = {
   137: { roshan: 2, catch: 2, aoe: 2, lockdown: 3, initiation: 3, frontline: 3 },                    // Primal Beast
   138: { scaling: 3 },                                                                               // Muerta
   145: { lane: 1 },                                                                                  // Kez
+  150: { catch: 2, lockdown: 2, push: 2, initiation: 2, frontline: 2 },                            // Bex - neu in 7.42, grobe Schaetzung
   155: { aoe: 2, counterinit: 2, save: 3 },                                                          // Largo
 };

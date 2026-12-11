@@ -70,5 +70,10 @@ window.HERO_SHORT = {
 // Der Admin-Bereich steckt in nur-lokal/admin.js. Dieser Ordner wird nicht hochgeladen,
 // online gibt es den Bereich deshalb gar nicht – hier ist nichts einzustellen.
 
+// Aktueller Patch: Nur Spiele ab diesem Zeitpunkt zählen für die Meta-Zahlen.
+// Bei einem neuen Patch hier Name und Startzeit eintragen (Startzeit = Unix-Sekunden,
+// zu finden unter https://api.opendota.com/api/constants/patch) und scripts/update-heroes.ps1 laufen lassen.
+window.PATCH = { name: "7.42", start: 1795037287, startDate: "18.11.2026" };
+
 window.POSITION_NAMES ={ 1: "Carry", 2: "Mid", 3: "Offlane", 4: "Soft Support", 5: "Hard Support" };
 window.BRACKET_NAMES = { 1: "Herald", 2: "Guardian", 3: "Crusader", 4: "Archon", 5: "Legend", 6: "Ancient", 7: "Divine+" };
