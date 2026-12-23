@@ -611,6 +611,10 @@ window.DOTA_PLAYERS = {
             "self": 4
           },
           {
+            "hero": 150,
+            "self": 3
+          },
+          {
             "hero": 128,
             "self": 3
           },
